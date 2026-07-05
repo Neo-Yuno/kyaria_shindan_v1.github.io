@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>なる時事</title>
+
+	<link
+		href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+		rel="stylesheet"
+	>
+
+	<style>
+		html {
+			scroll-behavior: smooth;
+		}
+
+		section {
+			scroll-margin-top: 80px;
+			min-height: 300px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<!-- Navbar -->
+	<nav class="navbar navbar-expand-lg bg-primary navbar-dark sticky-top">
+
+		<div class="container">
+
+			<a class="navbar-brand" href="#news">
+				なる時事～
+			</a>
+
+			<button
+				class="navbar-toggler"
+				type="button"
+				data-bs-toggle="collapse"
+				data-bs-target="#navbarMenu"
+			>
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarMenu">
+
+				<div class="navbar-nav me-auto">
+					<a class="nav-link" href="#news">時事問題</a>
+					<a class="nav-link" href="#today-topic">Today topic</a>
+					<a class="nav-link" href="#week-topic">Week topic</a>
+				</div>
+
+				<form class="d-flex" role="search">
+
+					<input
+						class="form-control me-2"
+						type="search"
+						placeholder="Search"
+					>
+
+					<button
+						class="btn btn-outline-light"
+						type="submit"
+					>
+						Search
+					</button>
+
+				</form>
+
+			</div>
+
+		</div>
+
+	</nav>
+
+	<!-- 時事問題 -->
+	<section id="news" class="p-5 bg-light">
+
+		<div class="container">
+
+			<h2 class="text-center mb-5">
+				時事問題
+			</h2>
+
+			<!-- グリッド -->
+			<div class="row justify-content-center g-4">
+
+				<!-- Card 1 -->
+				<div class="col-12 col-md-6 d-flex justify-content-center">
+
+					<div class="card shadow" style="width: 18rem;">
+
+						<div class="card-body text-center">
+
+							<h5 class="card-title">
+								５問チャレンジ
+							</h5>
+
+							<p class="card-text">
+								短時間で確認したい人向け
+							</p>
+
+							<a
+								href="quiz5.html"
+								class="btn btn-primary"
+							>
+								Start
+							</a>
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<!-- Card 2 -->
+				<div class="col-12 col-md-6 d-flex justify-content-center">
+
+					<div class="card shadow" style="width: 18rem;">
+
+						<div class="card-body text-center">
+
+							<h5 class="card-title">
+								１０問チャレンジ
+							</h5>
+
+							<p class="card-text">
+								しっかり確認したい人向け
+							</p>
+
+							<a
+								href="quiz10.html"
+								class="btn btn-success"
+							>
+								Start
+							</a>
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+
+		<!-- Today topic -->
+	<section id="today-topic" class="p-5">
+
+		<div class="container">
+
+			<h2 class="text-center mb-4">
+				Today topic
+			</h2>
+
+			<div class="accordion" id="todayAccordion">
+
+				<!-- 今日のニュース 1 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#todayTopic1"
+							data-news-button="today-1"
+						>
+							今日のニュース 1
+						</button>
+
+					</h2>
+
+					<div
+						id="todayTopic1"
+						class="accordion-collapse collapse show"
+						data-bs-parent="#todayAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="today-1">
+
+							ここに1つ目の今日のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<!-- 今日のニュース 2 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button collapsed"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#todayTopic2"
+							data-news-button="today-2"
+						>
+							今日のニュース 2
+						</button>
+
+					</h2>
+
+					<div
+						id="todayTopic2"
+						class="accordion-collapse collapse"
+						data-bs-parent="#todayAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="today-2">
+
+							ここに2つ目の今日のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<!-- 今日のニュース 3 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button collapsed"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#todayTopic3"
+							data-news-button="today-3"
+						>
+							今日のニュース 3
+						</button>
+
+					</h2>
+
+					<div
+						id="todayTopic3"
+						class="accordion-collapse collapse"
+						data-bs-parent="#todayAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="today-3">
+
+							ここに3つ目の今日のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+		<!-- Week topic -->
+	<section id="week-topic" class="p-5 bg-light">
+
+		<div class="container">
+
+			<h2 class="text-center mb-4">
+				Week topic
+			</h2>
+
+			<div class="accordion" id="weekAccordion">
+
+				<!-- 今週のニュース 1 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#weekTopic1"
+							data-news-button="week-1"
+						>
+							今週のニュース 1
+						</button>
+
+					</h2>
+
+					<div
+						id="weekTopic1"
+						class="accordion-collapse collapse show"
+						data-bs-parent="#weekAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="week-1">
+
+							ここに1つ目の今週のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<!-- 今週のニュース 2 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button collapsed"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#weekTopic2"
+							data-news-button="week-2"
+						>
+							今週のニュース 2
+						</button>
+
+					</h2>
+
+					<div
+						id="weekTopic2"
+						class="accordion-collapse collapse"
+						data-bs-parent="#weekAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="week-2">
+
+							ここに2つ目の今週のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<!-- 今週のニュース 3 -->
+				<div class="accordion-item">
+
+					<h2 class="accordion-header">
+
+						<button
+							class="accordion-button collapsed"
+							type="button"
+							data-bs-toggle="collapse"
+							data-bs-target="#weekTopic3"
+							data-news-button="week-3"
+						>
+							今週のニュース 3
+						</button>
+
+					</h2>
+
+					<div
+						id="weekTopic3"
+						class="accordion-collapse collapse"
+						data-bs-parent="#weekAccordion"
+					>
+
+						<div class="accordion-body" data-news-body="week-3">
+
+							ここに3つ目の今週のニュース記事を入れます。
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="news-topics.js"></script>
+
+</body>
+</html>
