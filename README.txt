@@ -1,26 +1,30 @@
-# 職種マップ診断 RIASECプロトタイプ
+# なる時事 公開用ファイル
 
-## GitHub Pagesで公開する手順
+このフォルダ内のファイル一式を、そのまま静的サイトとして公開できます。
 
-1. このフォルダ内の `index.html`、`style.css`、`script.js`、`.nojekyll` をリポジトリの一番上に置く
-2. GitHubの `Settings` → `Pages` を開く
-3. `Build and deployment` の `Source` を `Deploy from a branch` にする
-4. `Branch` を `main`、フォルダを `/ (root)` にして保存する
-5. 表示されたURLで、トップページに診断画面が出ることを確認する
+## 公開するファイル
 
-`index.html` がリポジトリ直下にない場合、GitHub PagesのトップURLでは表示されません。フォルダごとアップロードした場合は、フォルダの中身をリポジトリ直下へ移動してください。
+- `index.html`
+- `title.html`
+- `quiz5.html`
+- `quiz10.html`
+- `news-quiz.js`
+- `news-topics.js`
 
-## ファイル構成
+## おすすめ公開方法
 
-- `index.html`: 画面構造
-- `style.css`: デザイン
-- `script.js`: 質問、分岐、スコア計算、結果表示
-- `.nojekyll`: GitHub Pagesで静的ファイルをそのまま配信するための設定
+### Netlify
 
-## 使い方
+1. Netlify の Sites 画面を開く
+2. `public` フォルダをドラッグ&ドロップする
+3. 発行された URL にアクセスする
 
-1. 「診断を始める」を押す
-2. 質問に答える
-3. 結果画面でRIASECスコア、職種カード、授業、資格、大学中にやることを見る
+### GitHub Pages
 
-回答データは保存されず、ブラウザ内だけで処理されます。
+1. この `public` フォルダ内のファイルをリポジトリへ置く
+2. GitHub Pages の公開元を設定する
+3. `index.html` がトップページとして表示される
+
+## 注意
+
+ニュースは外部のRSS変換APIを使って取得しています。無料APIの状態によって、ニュース取得に失敗する場合があります。
